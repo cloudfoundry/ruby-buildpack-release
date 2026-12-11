@@ -1,0 +1,27 @@
+name: ruby-buildpack
+version: 1.11.6
+commit_hash: 96881b7
+uncommitted_changes: false
+jobs:
+- name: ruby-buildpack
+  version: 0a6705cb29f157392a02f419c68b03425222b649adc6a3f0f066f9b4160ffb44
+  fingerprint: 0a6705cb29f157392a02f419c68b03425222b649adc6a3f0f066f9b4160ffb44
+  sha1: sha256:b7b9a9f2a54516b2e2649ef291a176b9844d8446687bbf21086a89010d5b572a
+  packages:
+  - ruby-buildpack-cflinuxfs5
+  - ruby-buildpack-cflinuxfs4
+packages:
+- name: ruby-buildpack-cflinuxfs4
+  version: 43542ebed24ef9fcfdee28d107f60c52aaaacf02bc8c004506242071ebdff95f
+  fingerprint: 43542ebed24ef9fcfdee28d107f60c52aaaacf02bc8c004506242071ebdff95f
+  sha1: sha256:7ddbf37941439ec698238ecfda5e1ce5dc68a094e7863e28ea3925437a1f46c9
+  dependencies: []
+- name: ruby-buildpack-cflinuxfs5
+  version: d630c9d55c1a68227d6467f35bf0f04e9ab2c18180dfa5be00478812052d8a08
+  fingerprint: d630c9d55c1a68227d6467f35bf0f04e9ab2c18180dfa5be00478812052d8a08
+  sha1: sha256:34ceafb3d8c6d79e6255f4da12d9c323fa71905e657ef09b21e7154c96d2238a
+  dependencies: []
+license:
+  version: 01940e99a104ead4cef1a1b335a160adc5c1d52f4c4d4ac4f4b507cb146fe3bb
+  fingerprint: 01940e99a104ead4cef1a1b335a160adc5c1d52f4c4d4ac4f4b507cb146fe3bb
+  sha1: sha256:320db439331ec6b795d52a8bc4d10e487a6f6f760aa92a740a9ef2f84c019584
